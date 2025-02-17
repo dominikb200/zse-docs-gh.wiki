@@ -5,11 +5,12 @@ Instalacja
 To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 Użycie
-javadoc [packages|source-files] [options][@files]
 
-javadoc MojaKlasa.java
+`javadoc [packages|source-files] [options][@files]`
 
-javadoc *.java
+`javadoc MojaKlasa.java`
+
+`javadoc *.java`
 
 Wynik
    ril trap sigma
