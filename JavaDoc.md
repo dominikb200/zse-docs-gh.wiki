@@ -1,8 +1,13 @@
 #Narzędzie JavaDoc
+
+***
+
 Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
 
 Instalacja
 To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
+
+***
 
 Użycie
 
@@ -11,6 +16,8 @@ Użycie
 `javadoc MojaKlasa.java`
 
 `javadoc *.java`
+
+***
 
 Wynik
    ril trap sigma
