@@ -3,3 +3,4 @@
    - [PyDoc](https://github.com/dominikb200/zse-docs-gh/wiki/PyDoc)
    - [Sphinx](https://github.com/dominikb200/zse-docs-gh/wiki/Sphinx)
    - [phpDocumentator](https://github.com/dominikb200/zse-docs-gh/wiki/phpDocumentator)
+   - [Autor](https://github.com/dominikb200/zse-docs-gh/wiki/Autor)
