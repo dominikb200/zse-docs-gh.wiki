@@ -1,4 +1,4 @@
---- [Spis Treści](https://github.com/dominikb200/zse-docs-gh/wiki/Spis-treści) <br>
+[Spis Treści](https://github.com/dominikb200/zse-docs-gh/wiki/Spis-treści) <br>
 - [JavaDoc](https://github.com/dominikb200/zse-docs-gh/wiki/JavaDoc) dla języka Java tworzy witrynę dokumentacji <br>
 - [PyDoc](https://github.com/dominikb200/zse-docs-gh/wiki/PyDoc) dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej <br>
 - [Sphinx](https://github.com/dominikb200/zse-docs-gh/wiki/Sphinx) dla języka Python tworzy witrynę dokumentacji <br>
